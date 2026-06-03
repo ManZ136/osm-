@@ -43,8 +43,8 @@ export default function HomePage() {
       {/* Hero — scroll expansion avec intérieur de boutique */}
       <ScrollExpandMedia
         mediaType="image"
-        mediaSrc="https://images.unsplash.com/photo-1615460549969-36fa19521a4f?w=1280&q=80&auto=format&fit=crop"
-        bgImageSrc="https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=1920&q=80&auto=format&fit=crop"
+        mediaSrc="/images/osme-boutique.jpg"
+        bgImageSrc="/images/vallon-des-auffes.jpg"
         title="Osmé Marseille"
         date="Parfumerie de niche · Endoume"
         scrollToExpand="Faites défiler pour entrer"
