@@ -28,7 +28,7 @@ export default function ParfumsPage() {
 
   return (
     <>
-      <div className="bg-sand border-b border-[#EDE7D9] py-16">
+      <div className="bg-sand border-b border-[#DDDDE0] py-16">
         <Container>
           <p className="text-terracotta text-sm tracking-widest uppercase mb-3">Notre sélection</p>
           <h1
@@ -54,7 +54,7 @@ export default function ParfumsPage() {
                 className={`px-5 py-2 rounded-full text-sm font-medium transition-all duration-200 cursor-pointer ${
                   selectedFamille === f
                     ? 'bg-terracotta text-white'
-                    : 'bg-sand border border-[#EDE7D9] text-brown-medium hover:border-terracotta hover:text-terracotta'
+                    : 'bg-sand border border-[#DDDDE0] text-brown-medium hover:border-terracotta hover:text-terracotta'
                 }`}
               >
                 {familleLabels[f]}
@@ -93,7 +93,7 @@ export default function ParfumsPage() {
                     <p className="text-sm text-brown-medium leading-relaxed line-clamp-2 mb-4 flex-1">
                       {parfum.description}
                     </p>
-                    <div className="mt-auto pt-3 border-t border-[#EDE7D9] flex items-center justify-between">
+                    <div className="mt-auto pt-3 border-t border-[#DDDDE0] flex items-center justify-between">
                       <div>
                         <span className="font-semibold text-brown-dark">{parfum.prix} €</span>
                         <span className="text-xs text-brown-medium ml-2">{parfum.contenance} ml</span>

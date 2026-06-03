@@ -29,7 +29,7 @@ export function NewsletterForm() {
         value={email}
         onChange={(e) => setEmail(e.target.value)}
         placeholder="Votre adresse email"
-        className="flex-1 px-5 py-3 rounded-full border border-[#EDE7D9] bg-cream text-brown-dark placeholder:text-brown-medium/50 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta/30"
+        className="flex-1 px-5 py-3 rounded-full border border-[#DDDDE0] bg-cream text-brown-dark placeholder:text-brown-medium/50 text-sm focus:outline-none focus:ring-2 focus:ring-terracotta/30"
       />
       <Button type="submit" variant="primary" size="md">
         S&apos;abonner

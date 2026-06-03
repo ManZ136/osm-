@@ -56,7 +56,7 @@ export default function ContactPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
       />
 
-      <div className="bg-sand border-b border-[#EDE7D9] py-20">
+      <div className="bg-sand border-b border-[#DDDDE0] py-20">
         <Container>
           <p className="text-terracotta text-sm tracking-widest uppercase mb-3">Venez nous voir</p>
           <h1
@@ -129,7 +129,7 @@ export default function ContactPage() {
               </div>
 
               {/* Map */}
-              <div className="rounded-xl overflow-hidden border border-[#EDE7D9] h-72">
+              <div className="rounded-xl overflow-hidden border border-[#DDDDE0] h-72">
                 <iframe
                   src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2903.847!2d5.356!3d43.281!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12c9c0b1!2sEndoume%2C+Marseille!5e0!3m2!1sfr!2sfr!4v1"
                   width="100%"
@@ -169,7 +169,7 @@ export default function ContactPage() {
                       required
                       value={form.nom}
                       onChange={(e) => setForm({ ...form, nom: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl border border-[#EDE7D9] bg-sand text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30"
+                      className="w-full px-4 py-3 rounded-xl border border-[#DDDDE0] bg-sand text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30"
                       placeholder="Votre nom"
                     />
                   </div>
@@ -180,7 +180,7 @@ export default function ContactPage() {
                       required
                       value={form.email}
                       onChange={(e) => setForm({ ...form, email: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl border border-[#EDE7D9] bg-sand text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30"
+                      className="w-full px-4 py-3 rounded-xl border border-[#DDDDE0] bg-sand text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30"
                       placeholder="votre@email.fr"
                     />
                   </div>
@@ -189,7 +189,7 @@ export default function ContactPage() {
                     <select
                       value={form.sujet}
                       onChange={(e) => setForm({ ...form, sujet: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl border border-[#EDE7D9] bg-sand text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30"
+                      className="w-full px-4 py-3 rounded-xl border border-[#DDDDE0] bg-sand text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30"
                     >
                       <option value="">Choisir un sujet</option>
                       <option value="information">Information produit</option>
@@ -205,7 +205,7 @@ export default function ContactPage() {
                       required
                       value={form.message}
                       onChange={(e) => setForm({ ...form, message: e.target.value })}
-                      className="w-full px-4 py-3 rounded-xl border border-[#EDE7D9] bg-sand text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30 resize-none"
+                      className="w-full px-4 py-3 rounded-xl border border-[#DDDDE0] bg-sand text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30 resize-none"
                       placeholder="Votre message..."
                     />
                   </div>

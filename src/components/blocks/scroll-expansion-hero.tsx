@@ -286,7 +286,7 @@ const ScrollExpandMedia = ({
                 <div className='flex flex-col items-center text-center relative z-10 mt-4 transition-none'>
                   {date && (
                     <p
-                      className='text-2xl text-[#F6F1E7]'
+                      className='text-2xl text-[#F0F0EB]'
                       style={{ transform: `translateX(-${textTranslateX}vw)` }}
                     >
                       {date}
@@ -294,7 +294,7 @@ const ScrollExpandMedia = ({
                   )}
                   {scrollToExpand && (
                     <p
-                      className='text-[#F6F1E7]/80 font-medium text-center text-sm tracking-widest uppercase'
+                      className='text-[#F0F0EB]/80 font-medium text-center text-sm tracking-widest uppercase'
                       style={{ transform: `translateX(${textTranslateX}vw)` }}
                     >
                       {scrollToExpand}
@@ -309,7 +309,7 @@ const ScrollExpandMedia = ({
                 }`}
               >
                 <motion.h2
-                  className='text-5xl md:text-6xl lg:text-8xl font-normal text-[#F6F1E7] transition-none'
+                  className='text-5xl md:text-6xl lg:text-8xl font-normal text-[#F0F0EB] transition-none'
                   style={{
                     fontFamily: 'var(--font-serif)',
                     transform: `translateX(-${textTranslateX}vw)`,
@@ -318,7 +318,7 @@ const ScrollExpandMedia = ({
                   {firstWord}
                 </motion.h2>
                 <motion.h2
-                  className='text-5xl md:text-6xl lg:text-8xl font-normal text-center text-[#F6F1E7] transition-none italic'
+                  className='text-5xl md:text-6xl lg:text-8xl font-normal text-center text-[#F0F0EB] transition-none italic'
                   style={{
                     fontFamily: 'var(--font-serif)',
                     transform: `translateX(${textTranslateX}vw)`,

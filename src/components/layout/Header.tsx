@@ -17,7 +17,7 @@ export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-[#EDE7D9]">
+    <header className="sticky top-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-[#DDDDE0]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
@@ -63,13 +63,13 @@ export default function Header() {
 
       {/* Mobile menu */}
       {isOpen && (
-        <div className="md:hidden bg-cream border-t border-[#EDE7D9] px-4 pb-6">
+        <div className="md:hidden bg-cream border-t border-[#DDDDE0] px-4 pb-6">
           <nav className="flex flex-col gap-1 pt-4">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-brown-dark py-3 text-base font-medium border-b border-[#EDE7D9] hover:text-terracotta transition-colors"
+                className="text-brown-dark py-3 text-base font-medium border-b border-[#DDDDE0] hover:text-terracotta transition-colors"
                 onClick={() => setIsOpen(false)}
               >
                 {link.label}

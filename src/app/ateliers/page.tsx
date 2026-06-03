@@ -25,7 +25,7 @@ export default function AteliersPage() {
 
   return (
     <>
-      <div className="bg-sand border-b border-[#EDE7D9] py-20">
+      <div className="bg-sand border-b border-[#DDDDE0] py-20">
         <Container>
           <p className="text-terracotta text-sm tracking-widest uppercase mb-3">Apprenez &amp; créez</p>
           <h1
@@ -83,7 +83,7 @@ export default function AteliersPage() {
                         <p className="text-xs font-semibold uppercase tracking-widest text-brown-medium mb-3">Inclus</p>
                         <div className="flex flex-wrap gap-2">
                           {atelier.inclus.map((item) => (
-                            <span key={item} className="text-xs bg-cream border border-[#EDE7D9] text-brown-dark px-3 py-1.5 rounded-full">
+                            <span key={item} className="text-xs bg-cream border border-[#DDDDE0] text-brown-dark px-3 py-1.5 rounded-full">
                               {item}
                             </span>
                           ))}
@@ -112,7 +112,7 @@ export default function AteliersPage() {
                           <Users size={16} className="text-terracotta flex-shrink-0" />
                           <span>{atelier.places_restantes} / {atelier.places_total} places</span>
                         </div>
-                        <div className="pt-3 border-t border-[#EDE7D9]">
+                        <div className="pt-3 border-t border-[#DDDDE0]">
                           <p className="text-2xl font-semibold text-brown-dark mb-3">{atelier.prix} €</p>
                           <button
                             onClick={() => setSelectedAtelier(atelier.id === selectedAtelier ? null : atelier.id)}
@@ -131,7 +131,7 @@ export default function AteliersPage() {
 
                   {/* Inline reservation form */}
                   {selectedAtelier === atelier.id && !submitted && (
-                    <div className="mt-8 pt-8 border-t border-[#EDE7D9]">
+                    <div className="mt-8 pt-8 border-t border-[#DDDDE0]">
                       <h3
                         className="text-2xl text-brown-dark mb-6"
                         style={{ fontFamily: 'var(--font-serif)' }}
@@ -146,7 +146,7 @@ export default function AteliersPage() {
                             required
                             value={form.nom}
                             onChange={(e) => setForm({ ...form, nom: e.target.value })}
-                            className="w-full px-4 py-3 rounded-xl border border-[#EDE7D9] bg-cream text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30"
+                            className="w-full px-4 py-3 rounded-xl border border-[#DDDDE0] bg-cream text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30"
                             placeholder="Votre nom"
                           />
                         </div>
@@ -157,7 +157,7 @@ export default function AteliersPage() {
                             required
                             value={form.email}
                             onChange={(e) => setForm({ ...form, email: e.target.value })}
-                            className="w-full px-4 py-3 rounded-xl border border-[#EDE7D9] bg-cream text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30"
+                            className="w-full px-4 py-3 rounded-xl border border-[#DDDDE0] bg-cream text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30"
                             placeholder="votre@email.fr"
                           />
                         </div>
@@ -167,7 +167,7 @@ export default function AteliersPage() {
                             rows={3}
                             value={form.message}
                             onChange={(e) => setForm({ ...form, message: e.target.value })}
-                            className="w-full px-4 py-3 rounded-xl border border-[#EDE7D9] bg-cream text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30 resize-none"
+                            className="w-full px-4 py-3 rounded-xl border border-[#DDDDE0] bg-cream text-brown-dark focus:outline-none focus:ring-2 focus:ring-terracotta/30 resize-none"
                             placeholder="Questions, régime alimentaire, occasion spéciale..."
                           />
                         </div>
@@ -181,7 +181,7 @@ export default function AteliersPage() {
                   )}
 
                   {selectedAtelier === atelier.id && submitted && (
-                    <div className="mt-8 pt-8 border-t border-[#EDE7D9]">
+                    <div className="mt-8 pt-8 border-t border-[#DDDDE0]">
                       <div className="text-center py-8">
                         <div className="text-4xl mb-4">✓</div>
                         <h3 className="text-2xl text-brown-dark mb-2" style={{ fontFamily: 'var(--font-serif)' }}>Réservation confirmée !</h3>

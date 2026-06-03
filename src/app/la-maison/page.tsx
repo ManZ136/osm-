@@ -25,7 +25,7 @@ export default function LaMaisonPage() {
   return (
     <>
       {/* Hero */}
-      <div className="bg-sand border-b border-[#EDE7D9] py-24">
+      <div className="bg-sand border-b border-[#DDDDE0] py-24">
         <Container>
           <div className="max-w-3xl">
             <p className="text-terracotta text-sm tracking-widest uppercase mb-4">Notre histoire</p>
@@ -126,7 +126,7 @@ export default function LaMaisonPage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {valeurs.map(({ titre, description }) => (
-              <div key={titre} className="p-8 bg-cream rounded-xl border border-[#EDE7D9]">
+              <div key={titre} className="p-8 bg-cream rounded-xl border border-[#DDDDE0]">
                 <h3
                   className="text-2xl text-brown-dark mb-3"
                   style={{ fontFamily: 'var(--font-serif)' }}

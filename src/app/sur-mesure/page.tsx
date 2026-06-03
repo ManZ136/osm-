@@ -41,7 +41,7 @@ export default function SurMesurePage() {
   return (
     <>
       {/* Hero */}
-      <div className="bg-sand border-b border-[#EDE7D9] py-24">
+      <div className="bg-sand border-b border-[#DDDDE0] py-24">
         <Container>
           <div className="max-w-3xl">
             <p className="text-terracotta text-sm tracking-widest uppercase mb-4">Une expérience unique</p>
@@ -74,12 +74,12 @@ export default function SurMesurePage() {
             </p>
           </div>
           <div className="relative">
-            <div className="absolute left-8 top-0 bottom-0 w-px bg-[#EDE7D9] hidden md:block" />
+            <div className="absolute left-8 top-0 bottom-0 w-px bg-[#DDDDE0] hidden md:block" />
             <div className="space-y-12">
               {steps.map(({ icon: Icon, numero, titre, description }) => (
                 <div key={numero} className="flex gap-8 md:items-start group">
                   <div className="flex-shrink-0 relative z-10">
-                    <div className="w-16 h-16 rounded-full bg-cream border-2 border-[#EDE7D9] flex items-center justify-center group-hover:border-terracotta group-hover:bg-terracotta/5 transition-all duration-300">
+                    <div className="w-16 h-16 rounded-full bg-cream border-2 border-[#DDDDE0] flex items-center justify-center group-hover:border-terracotta group-hover:bg-terracotta/5 transition-all duration-300">
                       <Icon size={22} className="text-terracotta" />
                     </div>
                   </div>
@@ -127,12 +127,12 @@ export default function SurMesurePage() {
                   </li>
                 ))}
               </ul>
-              <div className="flex items-center gap-6 p-6 bg-cream rounded-xl border border-[#EDE7D9]">
+              <div className="flex items-center gap-6 p-6 bg-cream rounded-xl border border-[#DDDDE0]">
                 <div>
                   <p className="text-sm text-brown-medium mb-1">À partir de</p>
                   <p className="text-3xl font-semibold text-brown-dark">290 €</p>
                 </div>
-                <div className="h-12 w-px bg-[#EDE7D9]" />
+                <div className="h-12 w-px bg-[#DDDDE0]" />
                 <div>
                   <p className="text-sm text-brown-medium mb-1">Durée</p>
                   <p className="text-lg font-medium text-brown-dark">2h à 3h</p>

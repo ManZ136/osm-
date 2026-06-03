@@ -232,7 +232,7 @@ export default function HomePage() {
                   </h3>
                   <p className="text-brown-medium text-sm leading-relaxed line-clamp-3">{atelier.description}</p>
                 </div>
-                <div className="mt-auto pt-2 border-t border-[#EDE7D9] flex items-center justify-between">
+                <div className="mt-auto pt-2 border-t border-[#DDDDE0] flex items-center justify-between">
                   <div>
                     <p className="text-xs text-brown-medium">
                       {new Date(atelier.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })} · {atelier.duree}

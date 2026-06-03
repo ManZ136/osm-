@@ -32,7 +32,7 @@ export default async function ParfumDetailPage({ params }: { params: Promise<{ s
 
   return (
     <>
-      <div className="bg-sand border-b border-[#EDE7D9]">
+      <div className="bg-sand border-b border-[#DDDDE0]">
         <Container className="py-4">
           <nav className="text-sm text-brown-medium flex gap-2 items-center">
             <Link href="/" className="hover:text-terracotta transition-colors">Accueil</Link>
@@ -84,7 +84,7 @@ export default async function ParfumDetailPage({ params }: { params: Promise<{ s
                 <h3 className="text-xs font-semibold uppercase tracking-widest text-brown-medium mb-3">Notes de tête</h3>
                 <div className="flex flex-wrap gap-1.5">
                   {parfum.notes_tete.map((note) => (
-                    <span key={note} className="text-xs bg-cream border border-[#EDE7D9] text-brown-dark px-2 py-1 rounded-full">
+                    <span key={note} className="text-xs bg-cream border border-[#DDDDE0] text-brown-dark px-2 py-1 rounded-full">
                       {note}
                     </span>
                   ))}
@@ -94,7 +94,7 @@ export default async function ParfumDetailPage({ params }: { params: Promise<{ s
                 <h3 className="text-xs font-semibold uppercase tracking-widest text-brown-medium mb-3">Notes de cœur</h3>
                 <div className="flex flex-wrap gap-1.5">
                   {parfum.notes_coeur.map((note) => (
-                    <span key={note} className="text-xs bg-cream border border-[#EDE7D9] text-brown-dark px-2 py-1 rounded-full">
+                    <span key={note} className="text-xs bg-cream border border-[#DDDDE0] text-brown-dark px-2 py-1 rounded-full">
                       {note}
                     </span>
                   ))}
@@ -104,7 +104,7 @@ export default async function ParfumDetailPage({ params }: { params: Promise<{ s
                 <h3 className="text-xs font-semibold uppercase tracking-widest text-brown-medium mb-3">Notes de fond</h3>
                 <div className="flex flex-wrap gap-1.5">
                   {parfum.notes_fond.map((note) => (
-                    <span key={note} className="text-xs bg-cream border border-[#EDE7D9] text-brown-dark px-2 py-1 rounded-full">
+                    <span key={note} className="text-xs bg-cream border border-[#DDDDE0] text-brown-dark px-2 py-1 rounded-full">
                       {note}
                     </span>
                   ))}
@@ -113,7 +113,7 @@ export default async function ParfumDetailPage({ params }: { params: Promise<{ s
             </div>
 
             {/* Price & CTA */}
-            <div className="flex items-center justify-between py-6 border-t border-[#EDE7D9] mb-6">
+            <div className="flex items-center justify-between py-6 border-t border-[#DDDDE0] mb-6">
               <div>
                 <span className="text-3xl font-semibold text-brown-dark">{parfum.prix} €</span>
                 <span className="text-brown-medium ml-2">{parfum.contenance} ml</span>
