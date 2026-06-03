@@ -8,6 +8,7 @@ import { Card } from '@/components/ui/Card';
 import { parfums, createurs } from '@/data/parfums';
 import { NewsletterForm } from '@/components/ui/NewsletterForm';
 import { ateliers } from '@/data/ateliers';
+import ScrollExpandMedia from '@/components/blocks/scroll-expansion-hero';
 
 const pillars = [
   {
@@ -28,7 +29,7 @@ const pillars = [
   {
     icon: Users,
     titre: 'Communauté',
-    description: 'Ateliers, événements, rencontres avec les créateurs. Osmé est un lieu de vie autant qu\'une boutique.',
+    description: "Ateliers, événements, rencontres avec les créateurs. Osmé est un lieu de vie autant qu'une boutique.",
   },
 ];
 
@@ -39,39 +40,41 @@ export default function HomePage() {
 
   return (
     <>
-      {/* Hero */}
-      <section className="relative min-h-screen flex items-center bg-cream overflow-hidden">
-        <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-sand to-transparent opacity-60" />
-          <div className="absolute bottom-0 left-0 w-96 h-96 rounded-full bg-sage/10 blur-3xl" />
-          <div className="absolute top-1/4 right-1/4 w-64 h-64 rounded-full bg-terracotta/5 blur-2xl" />
-        </div>
-        <Container className="relative z-10">
-          <div className="max-w-3xl py-32">
-            <p className="text-terracotta text-sm font-medium tracking-widest uppercase mb-6">
-              Parfumerie de niche · Marseille Endoume
-            </p>
-            <h1
-              className="text-5xl md:text-7xl text-brown-dark leading-tight mb-6"
-              style={{ fontFamily: 'var(--font-serif)' }}
-            >
-              La parfumerie de niche
-              <em className="text-terracotta block">de Marseille.</em>
-            </h1>
-            <p className="text-xl text-brown-medium leading-relaxed mb-10 max-w-xl">
-              Composez le parfum qui vous ressemble. Sélection de créateurs du Sud, créations sur-mesure et ateliers olfactifs au cœur d&apos;Endoume.
-            </p>
-            <div className="flex flex-wrap gap-4">
-              <Button href="/parfums" variant="primary" size="lg">
-                Découvrir la collection
-              </Button>
-              <Button href="/sur-mesure" variant="secondary" size="lg">
-                Créer sur-mesure
-              </Button>
-            </div>
+      {/* Hero — scroll expansion avec intérieur de boutique */}
+      <ScrollExpandMedia
+        mediaType="image"
+        mediaSrc="https://images.unsplash.com/photo-1615460549969-36fa19521a4f?w=1280&q=80&auto=format&fit=crop"
+        bgImageSrc="https://images.unsplash.com/photo-1600857544200-b2f666a9a2ec?w=1920&q=80&auto=format&fit=crop"
+        title="Osmé Marseille"
+        date="Parfumerie de niche · Endoume"
+        scrollToExpand="Faites défiler pour entrer"
+        textBlend
+      >
+        {/* Contenu affiché après expansion complète */}
+        <div className="max-w-3xl mx-auto text-center py-8">
+          <p className="text-terracotta text-sm font-medium tracking-widest uppercase mb-6">
+            Parfumerie de niche · Marseille Endoume
+          </p>
+          <h2
+            className="text-4xl md:text-6xl text-brown-dark leading-tight mb-6"
+            style={{ fontFamily: 'var(--font-serif)' }}
+          >
+            Composez le parfum
+            <em className="text-terracotta block">qui vous ressemble.</em>
+          </h2>
+          <p className="text-xl text-brown-medium leading-relaxed mb-10 max-w-xl mx-auto">
+            Sélection de créateurs du Sud, créations sur-mesure et ateliers olfactifs au cœur d&apos;Endoume.
+          </p>
+          <div className="flex flex-wrap gap-4 justify-center">
+            <Button href="/parfums" variant="primary" size="lg">
+              Découvrir la collection
+            </Button>
+            <Button href="/sur-mesure" variant="secondary" size="lg">
+              Créer sur-mesure
+            </Button>
           </div>
-        </Container>
-      </section>
+        </div>
+      </ScrollExpandMedia>
 
       {/* Pillars */}
       <Section className="bg-sand">
