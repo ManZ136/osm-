@@ -29,7 +29,7 @@ export const parfums: Parfum[] = [
     notes_fond: ["Cèdre de l'Atlas", 'Mousse de chêne', 'Ambre gris'],
     prix: 145,
     contenance: 50,
-    image: '/images/parfums/garrigue-lumineuse.jpg',
+    image: 'https://images.unsplash.com/photo-1541558869434-196e82ac9a97?w=600&q=80&auto=format&fit=crop',
     origine_sud: true,
   },
   {
@@ -44,7 +44,7 @@ export const parfums: Parfum[] = [
     notes_fond: ['Musc blanc', 'Santal de Mysore', 'Iris'],
     prix: 185,
     contenance: 50,
-    image: '/images/parfums/rose-de-mai.jpg',
+    image: 'https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?w=600&q=80&auto=format&fit=crop',
     origine_sud: true,
   },
   {
@@ -59,7 +59,7 @@ export const parfums: Parfum[] = [
     notes_fond: ['Ambre', 'Benjoin', 'Vanille bourbon'],
     prix: 220,
     contenance: 75,
-    image: '/images/parfums/nuit-orientale.jpg',
+    image: 'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600&q=80&auto=format&fit=crop',
     origine_sud: false,
   },
   {
@@ -74,7 +74,7 @@ export const parfums: Parfum[] = [
     notes_fond: ['Musc propre', 'Cèdre blanc', 'Ambrette'],
     prix: 135,
     contenance: 50,
-    image: '/images/parfums/calanque-blanche.jpg',
+    image: 'https://images.unsplash.com/photo-1588776814546-1ffbb7d27bab?w=600&q=80&auto=format&fit=crop',
     origine_sud: true,
   },
   {
@@ -89,7 +89,7 @@ export const parfums: Parfum[] = [
     notes_fond: ['Santal australien', 'Cèdre de Virginie', 'Labdanum'],
     prix: 165,
     contenance: 100,
-    image: '/images/parfums/bois-de-cedrat.jpg',
+    image: 'https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=600&q=80&auto=format&fit=crop',
     origine_sud: true,
   },
   {
@@ -104,7 +104,7 @@ export const parfums: Parfum[] = [
     notes_fond: ["Benjoin de Siam", "Cire d'abeille", 'Patchouli'],
     prix: 195,
     contenance: 50,
-    image: '/images/parfums/jasmin-absolu.jpg',
+    image: 'https://images.unsplash.com/photo-1547887538-047928c79c97?w=600&q=80&auto=format&fit=crop',
     origine_sud: false,
   },
   {
@@ -119,7 +119,7 @@ export const parfums: Parfum[] = [
     notes_fond: ['Bois de oud blanc', 'Musc solaire', 'Ambre doux'],
     prix: 155,
     contenance: 75,
-    image: '/images/parfums/mistral-dore.jpg',
+    image: 'https://images.unsplash.com/photo-1600612253971-46f37e2af0bd?w=600&q=80&auto=format&fit=crop',
     origine_sud: true,
   },
   {
@@ -134,7 +134,7 @@ export const parfums: Parfum[] = [
     notes_fond: ["Encens de l'Hadramaout", 'Ambre gris', 'Musc animal'],
     prix: 245,
     contenance: 50,
-    image: '/images/parfums/velours-oriental.jpg',
+    image: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=600&q=80&auto=format&fit=crop',
     origine_sud: false,
   },
   {
@@ -149,7 +149,7 @@ export const parfums: Parfum[] = [
     notes_fond: ['Cèdre', 'Vétiver', 'Musc boisé'],
     prix: 148,
     contenance: 100,
-    image: '/images/parfums/figue-sauvage.jpg',
+    image: 'https://images.unsplash.com/photo-1490750967868-88df5691cc5e?w=600&q=80&auto=format&fit=crop',
     origine_sud: true,
   },
   {
@@ -164,7 +164,7 @@ export const parfums: Parfum[] = [
     notes_fond: ['Ambre blanc', 'Cèdre', 'Musc marin'],
     prix: 138,
     contenance: 50,
-    image: '/images/parfums/fleur-de-sel.jpg',
+    image: 'https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=600&q=80&auto=format&fit=crop',
     origine_sud: true,
   },
 ];
@@ -174,28 +174,28 @@ export const createurs = [
     nom: 'Atelier du Mistral',
     origine: 'Aix-en-Provence',
     description: "Fondé en 2012, l'Atelier du Mistral capture l'essence sauvage de la Provence dans des fragrances contemporaines et lumineuses.",
-    image: '/images/createurs/atelier-mistral.jpg',
+    image: 'https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800&q=80&auto=format&fit=crop',
     origine_sud: true,
   },
   {
     nom: 'Bastide Olfactive',
     origine: 'Grasse',
     description: 'Héritiers de la tradition grassoise, Bastide Olfactive travaille exclusivement avec des fleurs cultivées dans leur jardin centenaire.',
-    image: '/images/createurs/bastide-olfactive.jpg',
+    image: 'https://images.unsplash.com/photo-1523301343968-6a6ebf63c672?w=800&q=80&auto=format&fit=crop',
     origine_sud: true,
   },
   {
     nom: 'Les Senteurs du Sud',
     origine: 'Marseille',
     description: 'Un collectif de nez marseillais qui réinterprète le patrimoine olfactif méditerranéen à travers des créations audacieuses et poétiques.',
-    image: '/images/createurs/senteurs-sud.jpg',
+    image: 'https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=800&q=80&auto=format&fit=crop',
     origine_sud: true,
   },
   {
     nom: 'Domaine des Garrigues',
     origine: 'Montpellier',
     description: 'Installés au cœur des garrigues languedociennes, ils distillent eux-mêmes leurs matières premières pour des fragrances d\'une authenticité rare.',
-    image: '/images/createurs/domaine-garrigues.jpg',
+    image: 'https://images.unsplash.com/photo-1574158622682-e40e69881006?w=800&q=80&auto=format&fit=crop',
     origine_sud: true,
   },
 ];

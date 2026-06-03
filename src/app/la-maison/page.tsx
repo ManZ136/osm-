@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { Container } from '@/components/ui/Container';
 import { Section } from '@/components/ui/Section';
 
@@ -65,15 +66,27 @@ export default function LaMaisonPage() {
                 </p>
               </div>
             </div>
-            <div className="aspect-[4/5] bg-gradient-to-br from-[#E8DFD0] to-[#D4C5B0] rounded-xl flex items-center justify-center">
-              <span className="text-brown-medium/40 text-sm">Portrait de la fondatrice</span>
+            <div className="aspect-[4/5] relative rounded-xl overflow-hidden">
+              <Image
+                src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=800&q=80&auto=format&fit=crop"
+                alt="Baptiste Durel, fondateur d'Osmé"
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
             </div>
           </div>
 
           {/* Endoume */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
-            <div className="aspect-[4/3] bg-gradient-to-br from-mediterranean/20 to-[#C5D5D9] rounded-xl flex items-center justify-center lg:order-first">
-              <span className="text-brown-medium/40 text-sm">Vue du quartier Endoume</span>
+            <div className="aspect-[4/3] relative rounded-xl overflow-hidden lg:order-first">
+              <Image
+                src="https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800&q=80&auto=format&fit=crop"
+                alt="Quartier d'Endoume, Marseille"
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
             </div>
             <div>
               <p className="text-terracotta text-sm tracking-widest uppercase mb-3">Notre quartier</p>

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { Sparkles, Star, MapPin, Users, ArrowRight } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
 import { Section } from '@/components/ui/Section';
@@ -128,8 +129,14 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {featuredCreateurs.map((createur) => (
               <Card key={createur.nom} className="overflow-hidden group hover:shadow-md transition-shadow duration-300">
-                <div className="aspect-[4/3] bg-gradient-to-br from-sand to-[#E8DFD0] flex items-center justify-center">
-                  <span className="text-brown-medium/40 text-xs tracking-wide uppercase">Photo atelier</span>
+                <div className="aspect-[4/3] relative overflow-hidden">
+                  <Image
+                    src={createur.image}
+                    alt={createur.nom}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                  />
                 </div>
                 <div className="p-6">
                   <p className="text-xs text-sage font-medium tracking-widest uppercase mb-2">{createur.origine}</p>
@@ -151,8 +158,14 @@ export default function HomePage() {
       <Section className="bg-sand">
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div className="aspect-square bg-gradient-to-br from-[#E8DFD0] to-[#D4C5B0] rounded-xl flex items-center justify-center">
-              <span className="text-brown-medium/40 text-sm tracking-wide">Atelier sur-mesure</span>
+            <div className="aspect-square relative rounded-xl overflow-hidden">
+              <Image
+                src="https://images.unsplash.com/photo-1615751072497-5f5169febe17?w=800&q=80&auto=format&fit=crop"
+                alt="Atelier sur-mesure Osmé"
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
             </div>
             <div>
               <p className="text-terracotta text-sm tracking-widest uppercase mb-4">Une expérience unique</p>
@@ -261,8 +274,14 @@ export default function HomePage() {
                 Notre histoire
               </Button>
             </div>
-            <div className="aspect-square bg-gradient-to-br from-mediterranean/50 to-[#1a3d4a] rounded-xl flex items-center justify-center border border-cream/10">
-              <span className="text-cream/30 text-sm tracking-wide">Vue sur les calanques</span>
+            <div className="aspect-square relative rounded-xl overflow-hidden">
+              <Image
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80&auto=format&fit=crop"
+                alt="Marseille Endoume calanques"
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
             </div>
           </div>
         </Container>
@@ -311,8 +330,14 @@ export default function HomePage() {
             {featuredParfums.map((parfum) => (
               <Link key={parfum.id} href={`/parfums/${parfum.slug}`} className="group">
                 <Card className="overflow-hidden">
-                  <div className="aspect-square bg-gradient-to-br from-sand to-[#E8DFD0] flex items-center justify-center group-hover:from-[#E8DFD0] group-hover:to-[#D9CFB9] transition-all duration-300">
-                    <span className="text-brown-medium/30 text-xs tracking-wide uppercase">Flacon</span>
+                  <div className="aspect-square relative overflow-hidden">
+                    <Image
+                      src={parfum.image}
+                      alt={parfum.nom}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    />
                   </div>
                   <div className="p-5">
                     <div className="flex items-center justify-between mb-2">

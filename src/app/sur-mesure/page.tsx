@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { Beaker, Heart, Sparkles, Clock, Package } from 'lucide-react';
 import { Container } from '@/components/ui/Container';
 import { Section } from '@/components/ui/Section';
@@ -138,8 +139,14 @@ export default function SurMesurePage() {
                 </div>
               </div>
             </div>
-            <div className="aspect-square bg-gradient-to-br from-[#E8DFD0] to-[#D4C5B0] rounded-xl flex items-center justify-center">
-              <span className="text-brown-medium/40 text-sm">Atelier sur-mesure</span>
+            <div className="aspect-square relative rounded-xl overflow-hidden">
+              <Image
+                src="https://images.unsplash.com/photo-1598662779094-110c2bad80b5?w=800&q=80&auto=format&fit=crop"
+                alt="Expérience sur-mesure Osmé"
+                fill
+                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
             </div>
           </div>
         </Container>

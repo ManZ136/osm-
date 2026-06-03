@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Container } from '@/components/ui/Container';
 import { Section } from '@/components/ui/Section';
 import { Card } from '@/components/ui/Card';
@@ -66,8 +67,14 @@ export default function ParfumsPage() {
             {filtered.map((parfum) => (
               <Link key={parfum.id} href={`/parfums/${parfum.slug}`} className="group">
                 <Card className="overflow-hidden h-full flex flex-col hover:shadow-md transition-shadow duration-300">
-                  <div className="aspect-square bg-gradient-to-br from-sand to-[#E8DFD0] flex items-center justify-center group-hover:from-[#E8DFD0] group-hover:to-[#D9CFB9] transition-all duration-300">
-                    <span className="text-brown-medium/30 text-xs tracking-wide uppercase">Flacon</span>
+                  <div className="aspect-square relative overflow-hidden">
+                    <Image
+                      src={parfum.image}
+                      alt={parfum.nom}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    />
                   </div>
                   <div className="p-5 flex flex-col flex-1">
                     <div className="flex items-center justify-between mb-2">

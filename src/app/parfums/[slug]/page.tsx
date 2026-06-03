@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import Image from 'next/image';
 import { Container } from '@/components/ui/Container';
 import { Button } from '@/components/ui/Button';
 import { Card } from '@/components/ui/Card';
@@ -46,8 +47,15 @@ export default async function ParfumDetailPage({ params }: { params: Promise<{ s
       <Container className="py-16">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 mb-20">
           {/* Image */}
-          <div className="aspect-square bg-gradient-to-br from-sand to-[#E8DFD0] rounded-xl flex items-center justify-center">
-            <span className="text-brown-medium/30 text-sm tracking-wide">Photo du flacon</span>
+          <div className="aspect-square relative rounded-xl overflow-hidden bg-sand">
+            <Image
+              src={parfum.image}
+              alt={parfum.nom}
+              fill
+              className="object-cover"
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              priority
+            />
           </div>
 
           {/* Info */}
@@ -134,8 +142,14 @@ export default async function ParfumDetailPage({ params }: { params: Promise<{ s
               {sameCreateur.map((p) => (
                 <Link key={p.id} href={`/parfums/${p.slug}`} className="group">
                   <Card className="overflow-hidden hover:shadow-md transition-shadow duration-300">
-                    <div className="aspect-square bg-gradient-to-br from-sand to-[#E8DFD0] flex items-center justify-center">
-                      <span className="text-brown-medium/30 text-xs">Flacon</span>
+                    <div className="aspect-square relative overflow-hidden">
+                      <Image
+                        src={p.image}
+                        alt={p.nom}
+                        fill
+                        className="object-cover group-hover:scale-105 transition-transform duration-500"
+                        sizes="(max-width: 640px) 100vw, 33vw"
+                      />
                     </div>
                     <div className="p-5">
                       <span className="text-xs text-terracotta capitalize">{p.famille}</span>
