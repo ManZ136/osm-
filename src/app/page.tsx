@@ -44,7 +44,7 @@ export default function HomePage() {
       <ScrollExpandMedia
         mediaType="image"
         mediaSrc="/osme-boutique.png"
-        bgImageSrc="/vallon-des-auffes.png"
+        bgImageSrc="/lavande.png"
         title="Osmé Marseille"
         date="Parfumerie de niche · Endoume"
         scrollToExpand="Faites défiler pour entrer"
