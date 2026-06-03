@@ -13,7 +13,7 @@ const navLinks = [
   { label: 'Contact', href: '/contact' },
 ];
 
-export function Header() {
+export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
