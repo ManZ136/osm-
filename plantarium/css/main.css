@@ -1,0 +1,233 @@
+/* =============================================================
+   Plantarium — CSS Principal
+
+   PALETTE DE COULEURS
+   --color-green:       #3D8B37  (vert principal)
+   --color-green-light: #7BC47F  (vert clair / accents)
+   --color-green-dark:  #2A6324  (vert foncé / hover)
+   --color-coral:       #FF6B6B  (accent corail / badges)
+   --color-mustard:     #F4B942  (accent moutarde / highlights)
+   --color-bg:          #FAFAF5  (fond crème)
+   --color-surface:     #FFFFFF  (surfaces cartes)
+   --color-text:        #2C2C2C  (texte principal)
+   --color-text-muted:  #6B6B6B  (texte secondaire)
+   --color-border:      #E8E8E0  (bordures)
+   ============================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+/* ---- Reset ---- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+ul { list-style: none; }
+input, select { font-family: inherit; }
+
+/* ---- CSS Custom Properties ---- */
+:root {
+  --color-green:        #3D8B37;
+  --color-green-light:  #7BC47F;
+  --color-green-dark:   #2A6324;
+  --color-coral:        #FF6B6B;
+  --color-mustard:      #F4B942;
+  --color-bg:           #FAFAF5;
+  --color-surface:      #FFFFFF;
+  --color-text:         #2C2C2C;
+  --color-text-muted:   #6B6B6B;
+  --color-border:       #E8E8E0;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+
+  --radius-sm:  6px;
+  --radius-md:  12px;
+  --radius-lg:  20px;
+  --radius-xl:  32px;
+
+  --shadow-sm:  0 2px 8px rgba(0,0,0,.06);
+  --shadow-md:  0 4px 20px rgba(0,0,0,.10);
+  --shadow-lg:  0 8px 40px rgba(0,0,0,.14);
+
+  --transition: 0.25s ease;
+
+  --container:  1200px;
+  --space-xs:   .5rem;
+  --space-sm:   1rem;
+  --space-md:   1.5rem;
+  --space-lg:   2.5rem;
+  --space-xl:   4rem;
+}
+
+/* ---- Base ---- */
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  line-height: 1.2;
+}
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+/* ---- Sections ---- */
+section { padding: var(--space-xl) 0; }
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  color: var(--color-text);
+  margin-bottom: var(--space-lg);
+}
+
+.section-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.section-link {
+  color: var(--color-green);
+  font-weight: 500;
+  font-size: .95rem;
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+  transition: gap var(--transition);
+}
+.section-link:hover { gap: .6rem; }
+
+/* ---- Boutons ---- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: .75rem 1.6rem;
+  border-radius: var(--radius-xl);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: .95rem;
+  transition: all var(--transition);
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--color-green);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: var(--color-green-dark);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+.btn-secondary {
+  background: var(--color-mustard);
+  color: var(--color-text);
+}
+.btn-secondary:hover {
+  filter: brightness(0.92);
+  transform: translateY(-1px);
+}
+.btn-outline {
+  border: 2px solid var(--color-green);
+  color: var(--color-green);
+  background: transparent;
+}
+.btn-outline:hover {
+  background: var(--color-green);
+  color: #fff;
+}
+.btn-ghost {
+  color: var(--color-text-muted);
+  background: transparent;
+  padding: .5rem .8rem;
+}
+.btn-ghost:hover { color: var(--color-text); }
+.btn:disabled { opacity: .6; cursor: not-allowed; transform: none; }
+
+/* ---- Page title ---- */
+.page-hero {
+  background: linear-gradient(135deg, #EBF5E9 0%, #FFF8EE 100%);
+  padding: var(--space-lg) 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.page-hero h1 { font-size: clamp(1.6rem, 3vw, 2.4rem); }
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  font-size: .85rem;
+  color: var(--color-text-muted);
+  margin-bottom: .5rem;
+}
+.breadcrumb a:hover { color: var(--color-green); }
+.breadcrumb span { color: var(--color-border); }
+
+/* ---- Empty state ---- */
+.empty-state {
+  text-align: center;
+  padding: var(--space-xl);
+}
+.empty-icon { font-size: 3rem; margin-bottom: var(--space-sm); }
+.empty-state h3 { font-size: 1.4rem; margin-bottom: .5rem; }
+.empty-state p { color: var(--color-text-muted); margin-bottom: var(--space-md); }
+
+/* ---- Cart toast ---- */
+.cart-toast {
+  position: fixed;
+  top: 90px;
+  right: var(--space-md);
+  background: var(--color-text);
+  color: #fff;
+  padding: .9rem 1.4rem;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  font-size: .9rem;
+  z-index: 9999;
+  box-shadow: var(--shadow-lg);
+  transform: translateX(120%);
+  transition: transform .35s cubic-bezier(.34,1.56,.64,1);
+  max-width: 320px;
+}
+.cart-toast.show { transform: translateX(0); }
+.toast-icon { font-size: 1.2rem; }
+
+/* ---- Skeleton loaders ---- */
+.skeleton {
+  background: linear-gradient(90deg, #e8e8e0 25%, #f2f2ea 50%, #e8e8e0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-sm);
+}
+@keyframes shimmer {
+  0%   { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+.skeleton-img  { width:100%; aspect-ratio:4/5; border-radius: var(--radius-md) var(--radius-md) 0 0; }
+.skeleton-text { height: 14px; margin: 8px 0; border-radius: 4px; }
+.skeleton-text.short  { width: 40%; }
+.skeleton-text.medium { width: 65%; }
+.skeleton-btn  { height: 40px; margin-top: 12px; border-radius: var(--radius-xl); }
+
+/* ---- Product card added animation ---- */
+.product-card.added { animation: cardPop .3s ease; }
+@keyframes cardPop {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.03); }
+  100% { transform: scale(1); }
+}

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos — Plantarium</title>
+  <meta name="description" content="L'histoire de Plantarium, la boutique de plantes artificielles ultra-réalistes.">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="site-logo">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16 28 C16 28 6 20 6 12 C6 7.6 9.6 4 14 4 C14.7 4 15.4 4.1 16 4.3 C16.6 4.1 17.3 4 18 4 C22.4 4 26 7.6 26 12 C26 20 16 28 16 28Z" fill="currentColor" opacity="0.3"/>
+            <path d="M16 28 C16 28 10 21 10 14 C10 10.7 12.7 8 16 8 C19.3 8 22 10.7 22 14 C22 21 16 28 16 28Z" fill="currentColor"/>
+            <line x1="16" y1="28" x2="16" y2="31" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          Plantarium
+        </a>
+        <nav class="site-nav">
+          <a href="index.html" class="nav-link">Accueil</a>
+          <a href="shop.html" class="nav-link">Boutique</a>
+          <a href="about.html" class="nav-link active">À propos</a>
+        </nav>
+        <div style="display:flex;align-items:center;gap:.5rem">
+          <a href="cart.html" class="cart-btn" aria-label="Panier">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <path d="M16 10a4 4 0 01-8 0"/>
+            </svg>
+            <span class="cart-badge">0</span>
+          </a>
+          <button class="hamburger" id="hamburger-btn" aria-label="Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobile-nav">
+    <a href="index.html" class="nav-link">Accueil</a>
+    <a href="shop.html" class="nav-link">Boutique</a>
+    <a href="about.html" class="nav-link active">À propos</a>
+    <a href="cart.html" class="nav-link">🛒 Panier</a>
+  </nav>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="about-hero">
+      <div class="container">
+        <div class="hero-eyebrow" style="display:inline-flex;margin-bottom:var(--space-sm)">
+          🌿 Notre histoire
+        </div>
+        <h1>On a voulu le vert,<br><em style="font-style:italic;color:var(--color-green)">sans les contraintes.</em></h1>
+        <p>Plantarium est né d'une conviction simple : tout le monde mérite un intérieur verdoyant, qu'on ait la main verte ou pas.</p>
+      </div>
+    </section>
+
+    <!-- ===== HISTOIRE ===== -->
+    <section>
+      <div class="container">
+        <div class="about-story">
+          <img
+            src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=700&h=525&fit=crop"
+            alt="Atelier Plantarium"
+          >
+          <div class="about-text">
+            <h2>De la frustration à la passion</h2>
+            <p>
+              Tout a commencé en 2019 quand nos fondateurs — deux amis parisiens avec un appartement trop sombre
+              et des plantes qui mouraient en série — ont découvert les nouvelles générations de plantes artificielles.
+              Pas les fakes en plastique brillant des années 90. De vrais chefs-d'œuvre de réalisme.
+            </p>
+            <p>
+              Convaincus qu'il manquait une boutique qui prenait le sujet au sérieux, ils ont lancé Plantarium.
+              Une sélection rigoureuse, des matériaux premium, et une obsession pour le détail.
+            </p>
+            <p>
+              Aujourd'hui, plus de 2 500 clients ont transformé leur espace avec nos plantes — bureaux,
+              appartements, restaurants, hôtels. Tous avec le même résultat : du vert, du beau, sans effort.
+            </p>
+            <a href="shop.html" class="btn btn-primary" style="margin-top:var(--space-sm)">
+              Découvrir la collection →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CHIFFRES ===== -->
+    <section style="background:var(--color-green);color:#fff;padding:var(--space-xl) 0">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--space-lg);text-align:center">
+          <div>
+            <div style="font-family:var(--font-display);font-size:3rem;font-weight:700">2 500+</div>
+            <div style="opacity:.8;font-size:.95rem">Clients satisfaits</div>
+          </div>
+          <div>
+            <div style="font-family:var(--font-display);font-size:3rem;font-weight:700">50+</div>
+            <div style="opacity:.8;font-size:.95rem">Espèces disponibles</div>
+          </div>
+          <div>
+            <div style="font-family:var(--font-display);font-size:3rem;font-weight:700">4,9/5</div>
+            <div style="opacity:.8;font-size:.95rem">Note moyenne clients</div>
+          </div>
+          <div>
+            <div style="font-family:var(--font-display);font-size:3rem;font-weight:700">10 ans</div>
+            <div style="opacity:.8;font-size:.95rem">Durée de vie garantie</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== VALEURS ===== -->
+    <section style="background:var(--color-surface)">
+      <div class="container">
+        <h2 class="section-title" style="text-align:center;margin-bottom:var(--space-lg)">Nos valeurs</h2>
+        <div class="values-grid">
+          <div class="value-card">
+            <span style="font-size:2rem;display:block;margin-bottom:.5rem">🎯</span>
+            <h3>Réalisme avant tout</h3>
+            <p>Chaque plante est sélectionnée pour sa ressemblance avec l'original. Si on ne la trouve pas convaincante, elle n'entre pas dans la collection.</p>
+          </div>
+          <div class="value-card">
+            <span style="font-size:2rem;display:block;margin-bottom:.5rem">♻️</span>
+            <h3>Durabilité pensée</h3>
+            <p>Nos plantes durent 10 ans et plus. Moins de déchets qu'une plante naturelle qui meurt, moins d'eau consommée. Un choix responsable.</p>
+          </div>
+          <div class="value-card">
+            <span style="font-size:2rem;display:block;margin-bottom:.5rem">🤝</span>
+            <h3>Service humain</h3>
+            <p>Une question sur une plante, un conseil déco, un retour à gérer — on répond en moins de 24h. Pas de chatbot, de vraies personnes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section style="text-align:center">
+      <div class="container">
+        <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:var(--space-sm)">
+          Prêt à transformer votre espace ?
+        </h2>
+        <p style="color:var(--color-text-muted);margin-bottom:var(--space-lg);font-size:1.05rem">
+          Parcourez notre collection et trouvez la plante parfaite pour votre intérieur.
+        </p>
+        <a href="shop.html" class="btn btn-primary">Voir la boutique →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="site-logo">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M16 28 C16 28 6 20 6 12 C6 7.6 9.6 4 14 4 C14.7 4 15.4 4.1 16 4.3 C16.6 4.1 17.3 4 18 4 C22.4 4 26 7.6 26 12 C26 20 16 28 16 28Z" fill="currentColor" opacity="0.3"/>
+              <path d="M16 28 C16 28 10 21 10 14 C10 10.7 12.7 8 16 8 C19.3 8 22 10.7 22 14 C22 21 16 28 16 28Z" fill="currentColor"/>
+              <line x1="16" y1="28" x2="16" y2="31" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            Plantarium
+          </a>
+          <p class="footer-desc">Des plantes artificielles ultra-réalistes pour embellir votre intérieur sans contrainte.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Boutique</h4>
+          <ul>
+            <li><a href="shop.html">Tous les produits</a></li>
+            <li><a href="shop.html?cat=plantes-pot">Plantes en pot</a></li>
+            <li><a href="shop.html?cat=compositions">Compositions</a></li>
+            <li><a href="shop.html?cat=arbres">Arbres</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Informations</h4>
+          <ul>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="#">Livraison</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Légal</h4>
+          <ul>
+            <li><a href="#">Mentions légales</a></li>
+            <li><a href="#">CGV</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 Plantarium. Tous droits réservés.</span>
+        <span>Fait avec 💚 pour les amoureux du vert</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/shopify-api.js"></script>
+  <script src="js/cart.js"></script>
+  <script>
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 20));
+    const hamburger = document.getElementById('hamburger-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    hamburger.addEventListener('click', () => {
+      const open = mobileNav.classList.toggle('open');
+      hamburger.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>
